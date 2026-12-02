@@ -1,16 +1,6 @@
 {
-  "equity": 2471.07274109827,
-  "open_position": {
-    "pair": "HYPE-USDT",
-    "entry": 66.14305499999999,
-    "qty": 4.887314403233116,
-    "stop": 60.425,
-    "fee_in": 0.2586095243002721,
-    "mfe": 0.0,
-    "mae": 0.0,
-    "entry_ts": 1795752065068,
-    "bars": 118
-  },
+  "equity": 2797.038083072066,
+  "open_position": null,
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -347,9 +337,30 @@
       "mfe": 0.0,
       "mae": 0.0,
       "ts_exit": "2026-11-26 11:01"
+    },
+    {
+      "pair": "HYPE-USDT",
+      "entry": 66.14305499999999,
+      "exit": 66.74960850000001,
+      "qty": 4.887314403233116,
+      "pnl": 2.4448,
+      "pct": 0.917,
+      "reason": "signal",
+      "mfe": 0.0,
+      "mae": 0.0,
+      "ts_exit": "2026-12-02 03:00"
     }
   ],
   "tape": [
+    {
+      "side": "SELL",
+      "pair": "HYPE-USDT",
+      "price": 66.74960850000001,
+      "note": "signal",
+      "pnl": 2.4448,
+      "pct": 0.917,
+      "ts": "2026-12-02 03:00"
+    },
     {
       "side": "BUY",
       "pair": "HYPE-USDT",
@@ -740,16 +751,7 @@
       "price": 0.080690325,
       "note": "hvol_entry",
       "ts": "2026-10-15 09:00"
-    },
-    {
-      "side": "SELL",
-      "pair": "STRK-USDT",
-      "price": 0.082428765,
-      "note": "stop",
-      "pnl": -36.9103,
-      "pct": -30.7493,
-      "ts": "2026-10-12 23:00"
     }
   ],
-  "total_sells": 28
+  "total_sells": 29
 }
