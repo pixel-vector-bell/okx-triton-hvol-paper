@@ -1,16 +1,6 @@
 {
-  "equity": 2219.717049970137,
-  "open_position": {
-    "pair": "XLM-USDT",
-    "entry": 0.12156075,
-    "qty": 4565.949704543971,
-    "stop": 0.11643,
-    "fee_in": 0.4440322164373149,
-    "mfe": 0.0,
-    "mae": 0.0,
-    "entry_ts": 1796965217964,
-    "bars": 37
-  },
+  "equity": 2778.638186123602,
+  "open_position": null,
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -407,9 +397,30 @@
       "mfe": 0.0,
       "mae": 0.0,
       "ts_exit": "2026-12-10 09:02"
+    },
+    {
+      "pair": "XLM-USDT",
+      "entry": 0.12156075,
+      "exit": 0.122508715,
+      "qty": 4565.949704543971,
+      "pnl": 3.4368,
+      "pct": 0.7798,
+      "reason": "signal",
+      "mfe": 0.0,
+      "mae": 0.0,
+      "ts_exit": "2026-12-12 19:00"
     }
   ],
   "tape": [
+    {
+      "side": "SELL",
+      "pair": "XLM-USDT",
+      "price": 0.122508715,
+      "note": "signal",
+      "pnl": 3.4368,
+      "pct": 0.7798,
+      "ts": "2026-12-12 19:00"
+    },
     {
       "side": "BUY",
       "pair": "XLM-USDT",
@@ -800,16 +811,7 @@
       "price": 0.41330655,
       "note": "hvol_entry",
       "ts": "2026-10-25 01:00"
-    },
-    {
-      "side": "SELL",
-      "pair": "DOGE-USDT",
-      "price": 0.07794100999999999,
-      "note": "stop",
-      "pnl": -19.7207,
-      "pct": -3.1671,
-      "ts": "2026-10-23 23:00"
     }
   ],
-  "total_sells": 33
+  "total_sells": 34
 }
