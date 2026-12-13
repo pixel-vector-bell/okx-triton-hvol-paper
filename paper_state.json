@@ -1,6 +1,16 @@
 {
-  "equity": 2778.638186123602,
-  "open_position": null,
+  "equity": 2222.465966789102,
+  "open_position": {
+    "pair": "SOL-USDT",
+    "entry": 58.08903,
+    "qty": 9.566825908863006,
+    "stop": 56.84,
+    "fee_in": 0.44458210977977636,
+    "mfe": 0.0,
+    "mae": 0.0,
+    "entry_ts": 1797141628158,
+    "bars": 0
+  },
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -413,6 +423,13 @@
   ],
   "tape": [
     {
+      "side": "BUY",
+      "pair": "SOL-USDT",
+      "price": 58.08903,
+      "note": "hvol_entry",
+      "ts": "2026-12-13 06:00"
+    },
+    {
       "side": "SELL",
       "pair": "XLM-USDT",
       "price": 0.122508715,
@@ -804,13 +821,6 @@
       "pnl": -5.5179,
       "pct": -0.7771,
       "ts": "2026-10-27 02:01"
-    },
-    {
-      "side": "BUY",
-      "pair": "ONDO-USDT",
-      "price": 0.41330655,
-      "note": "hvol_entry",
-      "ts": "2026-10-25 01:00"
     }
   ],
   "total_sells": 34
