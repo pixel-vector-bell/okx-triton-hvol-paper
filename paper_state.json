@@ -1,16 +1,6 @@
 {
-  "equity": 2222.465966789102,
-  "open_position": {
-    "pair": "SOL-USDT",
-    "entry": 58.08903,
-    "qty": 9.566825908863006,
-    "stop": 56.84,
-    "fee_in": 0.44458210977977636,
-    "mfe": 0.0,
-    "mae": 0.0,
-    "entry_ts": 1797141628158,
-    "bars": 15
-  },
+  "equity": 2773.945522778654,
+  "open_position": null,
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -419,9 +409,30 @@
       "mfe": 0.0,
       "mae": 0.0,
       "ts_exit": "2026-12-12 19:00"
+    },
+    {
+      "pair": "SOL-USDT",
+      "entry": 58.08903,
+      "exit": 57.691140000000004,
+      "qty": 9.566825908863006,
+      "pnl": -4.6927,
+      "pct": -0.685,
+      "reason": "signal",
+      "mfe": 0.0,
+      "mae": 0.0,
+      "ts_exit": "2026-12-13 22:00"
     }
   ],
   "tape": [
+    {
+      "side": "SELL",
+      "pair": "SOL-USDT",
+      "price": 57.691140000000004,
+      "note": "signal",
+      "pnl": -4.6927,
+      "pct": -0.685,
+      "ts": "2026-12-13 22:00"
+    },
     {
       "side": "BUY",
       "pair": "SOL-USDT",
@@ -812,16 +823,7 @@
       "price": 0.078209085,
       "note": "hvol_entry",
       "ts": "2026-10-27 16:00"
-    },
-    {
-      "side": "SELL",
-      "pair": "ONDO-USDT",
-      "price": 0.41009485,
-      "note": "signal",
-      "pnl": -5.5179,
-      "pct": -0.7771,
-      "ts": "2026-10-27 02:01"
     }
   ],
-  "total_sells": 34
+  "total_sells": 35
 }
