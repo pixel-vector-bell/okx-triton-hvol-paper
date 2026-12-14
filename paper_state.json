@@ -1,6 +1,16 @@
 {
-  "equity": 2773.945522778654,
-  "open_position": null,
+  "equity": 2230.588233735349,
+  "open_position": {
+    "pair": "ENA-USDT",
+    "entry": 0.104362155,
+    "qty": 5202.297237755952,
+    "stop": 0.09903,
+    "fee_in": 0.4343383605462068,
+    "mfe": 0.0,
+    "mae": 0.0,
+    "entry_ts": 1797217231902,
+    "bars": 0
+  },
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -425,6 +435,13 @@
   ],
   "tape": [
     {
+      "side": "BUY",
+      "pair": "ENA-USDT",
+      "price": 0.104362155,
+      "note": "hvol_entry",
+      "ts": "2026-12-14 03:00"
+    },
+    {
       "side": "SELL",
       "pair": "SOL-USDT",
       "price": 57.691140000000004,
@@ -816,13 +833,6 @@
       "pnl": -2.2794,
       "pct": -0.2277,
       "ts": "2026-10-29 02:01"
-    },
-    {
-      "side": "BUY",
-      "pair": "DOGE-USDT",
-      "price": 0.078209085,
-      "note": "hvol_entry",
-      "ts": "2026-10-27 16:00"
     }
   ],
   "total_sells": 35
