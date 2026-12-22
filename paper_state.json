@@ -1,16 +1,6 @@
 {
-  "equity": 2281.2813954993435,
-  "open_position": {
-    "pair": "UNI-USDT",
-    "entry": 4.3371675,
-    "qty": 131.52234396342507,
-    "stop": 4.225,
-    "fee_in": 0.45634754860959065,
-    "mfe": 0.0,
-    "mae": 0.0,
-    "entry_ts": 1797908432692,
-    "bars": 2
-  },
+  "equity": 2833.0887005227514,
+  "open_position": null,
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -467,9 +457,30 @@
       "mfe": 0.0,
       "mae": 0.0,
       "ts_exit": "2026-12-21 09:00"
+    },
+    {
+      "pair": "UNI-USDT",
+      "entry": 4.3371675,
+      "exit": 4.1988995,
+      "qty": 131.52234396342507,
+      "pnl": -19.0835,
+      "pct": -3.188,
+      "reason": "stop",
+      "mfe": 0.0,
+      "mae": 0.0,
+      "ts_exit": "2026-12-22 06:00"
     }
   ],
   "tape": [
+    {
+      "side": "SELL",
+      "pair": "UNI-USDT",
+      "price": 4.1988995,
+      "note": "stop",
+      "pnl": -19.0835,
+      "pct": -3.188,
+      "ts": "2026-12-22 06:00"
+    },
     {
       "side": "BUY",
       "pair": "UNI-USDT",
@@ -860,16 +871,7 @@
       "price": 0.04370183999999999,
       "note": "hvol_entry",
       "ts": "2026-11-02 04:00"
-    },
-    {
-      "side": "SELL",
-      "pair": "AVAX-USDT",
-      "price": 8.6466745,
-      "note": "signal",
-      "pnl": -1.4486,
-      "pct": -0.0884,
-      "ts": "2026-11-01 19:02"
     }
   ],
-  "total_sells": 38
+  "total_sells": 39
 }
