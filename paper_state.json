@@ -1,16 +1,6 @@
 {
-  "equity": 2337.104414728716,
-  "open_position": {
-    "pair": "WLD-USDT",
-    "entry": 0.24882435,
-    "qty": 1991.7175129427721,
-    "stop": 0.2346,
-    "fee_in": 0.3964702524332815,
-    "mfe": 0.0,
-    "mae": 0.0,
-    "entry_ts": 1797930032892,
-    "bars": 21
-  },
+  "equity": 2819.2693029602956,
+  "open_position": null,
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -479,9 +469,30 @@
       "mfe": 0.0,
       "mae": 0.0,
       "ts_exit": "2026-12-22 06:00"
+    },
+    {
+      "pair": "WLD-USDT",
+      "entry": 0.24882435,
+      "exit": 0.24227880000000002,
+      "qty": 1991.7175129427721,
+      "pnl": -13.8194,
+      "pct": -2.6306,
+      "reason": "signal",
+      "mfe": 0.0,
+      "mae": 0.0,
+      "ts_exit": "2026-12-23 07:00"
     }
   ],
   "tape": [
+    {
+      "side": "SELL",
+      "pair": "WLD-USDT",
+      "price": 0.24227880000000002,
+      "note": "signal",
+      "pnl": -13.8194,
+      "pct": -2.6306,
+      "ts": "2026-12-23 07:00"
+    },
     {
       "side": "BUY",
       "pair": "WLD-USDT",
@@ -872,16 +883,7 @@
       "price": 0.041290635,
       "note": "hvol_entry",
       "ts": "2026-11-03 10:00"
-    },
-    {
-      "side": "SELL",
-      "pair": "STRK-USDT",
-      "price": 0.04175911,
-      "note": "stop",
-      "pnl": -26.8312,
-      "pct": -4.4454,
-      "ts": "2026-11-02 07:00"
     }
   ],
-  "total_sells": 39
+  "total_sells": 40
 }
