@@ -1,6 +1,16 @@
 {
-  "equity": 2796.3907414499577,
-  "open_position": null,
+  "equity": 2236.665170641334,
+  "open_position": {
+    "pair": "NEAR-USDT",
+    "entry": 2.2101045,
+    "qty": 253.05506969918915,
+    "stop": 2.111,
+    "fee_in": 0.4474225186319933,
+    "mfe": 0.0,
+    "mae": 0.0,
+    "entry_ts": 1798502439185,
+    "bars": 0
+  },
   "closed_trades": [
     {
       "pair": "APT-USDT",
@@ -509,6 +519,13 @@
   ],
   "tape": [
     {
+      "side": "BUY",
+      "pair": "NEAR-USDT",
+      "price": 2.2101045,
+      "note": "hvol_entry",
+      "ts": "2026-12-29 00:00"
+    },
+    {
       "side": "SELL",
       "pair": "UNI-USDT",
       "price": 4.3987995,
@@ -900,13 +917,6 @@
       "pnl": -23.422,
       "pct": -3.8769,
       "ts": "2026-11-07 15:00"
-    },
-    {
-      "side": "BUY",
-      "pair": "STRK-USDT",
-      "price": 0.04234116,
-      "note": "hvol_entry",
-      "ts": "2026-11-07 06:00"
     }
   ],
   "total_sells": 42
